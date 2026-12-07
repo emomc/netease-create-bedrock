@@ -1,0 +1,16 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.create_bedrock.create.redstone_remote": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "material.default"
+        }
+      ],
+      "textures": [
+        "q.is_using_item ? texture.on : texture.off"
+      ]
+    }
+  }
+}

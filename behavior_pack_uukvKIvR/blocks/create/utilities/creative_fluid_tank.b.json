@@ -1,0 +1,129 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:creative_fluid_tank",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.appliances"
+      },
+      "states": {
+        "create:size": [
+          1,
+          2,
+          3
+        ],
+        "create:height": [
+          "single",
+          "bottom",
+          "middle",
+          "top"
+        ],
+        "create:pos_x": [
+          0,
+          1,
+          2
+        ],
+        "create:pos_z": [
+          0,
+          1,
+          2
+        ],
+        "create:off": [
+          false,
+          true
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "Creative Fluid Tank",
+      "minecraft:destructible_by_explosion": true,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 15
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:light_emission": 0,
+      "minecraft:geometry": {
+        "identifier": "geometry.fluid_tank",
+        "bone_visibility": {
+          "small": "q.block_state('create:size') == 1 && q.block_state('create:height') == 'single'",
+          "small_top": "q.block_state('create:size') == 1 && q.block_state('create:height') == 'top'",
+          "small_middle": "q.block_state('create:size') == 1 && q.block_state('create:height') == 'middle'",
+          "small_bottom": "q.block_state('create:size') == 1 && q.block_state('create:height') == 'bottom'",
+          "medium_unit_left_north": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 0",
+          "medium_unit_right_north": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 0",
+          "medium_unit_left_south": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 1",
+          "medium_unit_right_south": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 1",
+          "medium_top_left_back": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 0",
+          "medium_top_right_back": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 0",
+          "medium_top_left_face": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 1",
+          "medium_top_right_face": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 1",
+          "medium_middle_left_back": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 0",
+          "medium_middle_right_back": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 0",
+          "medium_middle_left_face": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 1",
+          "medium_middle_right_face": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 1",
+          "medium_bottom_left_back": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 0",
+          "medium_bottom_right_back": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 0",
+          "medium_bottom_left_face": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 1",
+          "medium_bottom_right_face": "q.block_state('create:size') == 2 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 1",
+          "large_unit_left_north": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 0",
+          "large_unit_center_north": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 0",
+          "large_unit_right_north": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 0",
+          "large_unit_middle_left": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 1",
+          "large_unit_middle_center": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 1",
+          "large_unit_middle_right": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 1",
+          "large_unit_left_south": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 2",
+          "large_unit_center_south": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 2",
+          "large_unit_right_south": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'single' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 2",
+          "large_top_back_left": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 0",
+          "large_top_back_center": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 0",
+          "large_top_back_right": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 0",
+          "large_top_middle_left": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 1",
+          "large_top_middle_center": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 1",
+          "large_top_middle_right": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 1",
+          "large_top_face_left": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 2",
+          "large_top_face_center": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 2",
+          "large_top_face_right": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'top' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 2",
+          "large_middle_back_left": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 0",
+          "large_middle_back_center": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 0",
+          "large_middle_back_right": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 0",
+          "large_middle_middle_left2": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 1",
+          "large_middle_middle_center2": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 1",
+          "large_middle_middle_right2": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 1",
+          "large_middle_face_left": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 2",
+          "large_middle_face_center": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 2",
+          "large_middle_face_right": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'middle' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 2",
+          "large_bottom_back_left": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 0",
+          "large_bottom_back_center": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 0",
+          "large_bottom_back_right": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 0",
+          "large_bottom_middle_left": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 1",
+          "large_bottom_middle_center": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 1",
+          "large_bottom_middle_right": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 1",
+          "large_bottom_face_left": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 0 && q.block_state('create:pos_z') == 2",
+          "large_bottom_face_center": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 1 && q.block_state('create:pos_z') == 2",
+          "large_bottom_face_right": "q.block_state('create:size') == 3 && q.block_state('create:height') == 'bottom' && q.block_state('create:pos_x') == 2 && q.block_state('create:pos_z') == 2"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:creative_fluid_tank",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:loot": "loot_tables/create/bedrock/creative_fluid_tank.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:off')",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "create:creative_fluid_tank_off",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

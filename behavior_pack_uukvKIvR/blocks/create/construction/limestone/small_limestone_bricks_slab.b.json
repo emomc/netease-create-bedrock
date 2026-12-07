@@ -1,0 +1,106 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:small_limestone_bricks_slab",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.building"
+      },
+      "traits": {
+        "minecraft:placement_position": {
+          "enabled_states": [
+            "minecraft:vertical_half"
+          ]
+        }
+      },
+      "states": {
+        "create:is_full_block": [
+          false,
+          true
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('minecraft:vertical_half') == 'top'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              8,
+              -8
+            ],
+            "size": [
+              16,
+              8,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:is_full_block')",
+        "components": {
+          "minecraft:collision_box": true,
+          "minecraft:selection_box": true
+        }
+      }
+    ],
+    "components": {
+      "minecraft:map_color": "#976D4D",
+      "minecraft:geometry": {
+        "identifier": "geometry.create_bedrock.create.slab",
+        "bone_visibility": {
+          "top": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:is_full_block')",
+          "bottom": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:is_full_block')"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:small_limestone_bricks",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          8,
+          16
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          8,
+          16
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 7.5
+      }
+    }
+  }
+}

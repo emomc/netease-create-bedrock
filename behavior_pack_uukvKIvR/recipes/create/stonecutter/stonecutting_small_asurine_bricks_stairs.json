@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "create:stonecutting_small_asurine_bricks_stairs"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "create:asurine"
+      }
+    ],
+    "result": {
+      "count": 1,
+      "item": "create:small_asurine_bricks_stairs"
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

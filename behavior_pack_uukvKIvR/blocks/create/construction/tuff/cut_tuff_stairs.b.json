@@ -1,0 +1,831 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:cut_tuff_stairs",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.building"
+      },
+      "traits": {
+        "minecraft:placement_position": {
+          "enabled_states": [
+            "minecraft:vertical_half"
+          ]
+        },
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      },
+      "states": {
+        "create:corner": [
+          "none",
+          "inner_left",
+          "inner_right",
+          "outer_left",
+          "outer_right"
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.stairs",
+            "bone_visibility": {
+              "bottom_se": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_left'",
+              "bottom_sw": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_right'",
+              "bottom_nw": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'inner_right'",
+              "bottom_ne": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'inner_left'",
+              "top_se": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_left'",
+              "top_sw": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_right'",
+              "top_ne": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'inner_left'",
+              "top_nw": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'inner_right'"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.stairs",
+            "bone_visibility": {
+              "bottom_ne": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_left'",
+              "bottom_se": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_right'",
+              "bottom_sw": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'inner_right'",
+              "bottom_nw": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'inner_left'",
+              "top_ne": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_left'",
+              "top_se": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_right'",
+              "top_nw": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'inner_left'",
+              "top_sw": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'inner_right'"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.stairs",
+            "bone_visibility": {
+              "bottom_sw": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_left'",
+              "bottom_nw": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_right'",
+              "bottom_ne": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'inner_right'",
+              "bottom_se": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'inner_left'",
+              "top_sw": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_left'",
+              "top_nw": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_right'",
+              "top_se": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'inner_left'",
+              "top_ne": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'inner_right'"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'inner_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'inner_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'outer_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'outer_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'inner_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'inner_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'outer_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'outer_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'inner_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'inner_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'outer_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'outer_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'inner_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'inner_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'outer_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'outer_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'inner_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'inner_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'outer_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'outer_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'inner_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'inner_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'outer_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'outer_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'inner_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'inner_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'outer_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('create:corner') == 'outer_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'inner_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'inner_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'outer_left'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('minecraft:vertical_half') == 'top' && q.block_state('create:corner') == 'outer_right'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -8
+            ],
+            "size": [
+              16,
+              16,
+              16
+            ]
+          }
+        }
+      }
+    ],
+    "components": {
+      "tag:minecraft:cornerable_stairs": {},
+      "minecraft:map_color": "#976D4D",
+      "minecraft:item_visual": {
+        "geometry": {
+          "identifier": "geometry.create_bedrock.create.stairs",
+          "bone_visibility": {
+            "bottom_se": true,
+            "bottom_sw": true,
+            "bottom_ne": true,
+            "bottom_nw": true,
+            "top_se": false,
+            "top_sw": false,
+            "top_ne": true,
+            "top_nw": true
+          }
+        },
+        "material_instances": {
+          "*": {
+            "texture": "create:cut_tuff",
+            "render_method": "opaque"
+          }
+        }
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.create_bedrock.create.stairs",
+        "bone_visibility": {
+          "bottom_nw": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_left'",
+          "bottom_ne": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_right'",
+          "bottom_se": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'inner_right'",
+          "bottom_sw": "q.block_state('minecraft:vertical_half') == 'bottom' || q.block_state('create:corner') == 'inner_left'",
+          "top_nw": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_left'",
+          "top_ne": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'none' || q.block_state('create:corner') == 'inner_right' || q.block_state('create:corner') == 'inner_left' || q.block_state('create:corner') == 'outer_right'",
+          "top_sw": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'inner_left'",
+          "top_se": "q.block_state('minecraft:vertical_half') == 'top' || q.block_state('create:corner') == 'inner_right'"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:cut_tuff",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 7.5
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "can_contain_liquid": true,
+            "on_liquid_touches": "no_reaction"
+          }
+        ]
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      },
+      "netease:listen_block_remove": {
+        "value": true
+      }
+    }
+  }
+}

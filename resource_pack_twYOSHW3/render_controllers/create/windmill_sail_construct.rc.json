@@ -1,0 +1,49 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.create_bedrock.create.windmill_sail_frame": {
+      "geometry": "Geometry.frame",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ]
+    },
+    "controller.render.create_bedrock.create.windmill_sail_canvas": {
+      "arrays": {
+        "textures": {
+          "Array.canvas": [
+            "Texture.canvas_white",
+            "Texture.canvas_light_gray",
+            "Texture.canvas_gray",
+            "Texture.canvas_black",
+            "Texture.canvas_brown",
+            "Texture.canvas_red",
+            "Texture.canvas_orange",
+            "Texture.canvas_yellow",
+            "Texture.canvas_lime",
+            "Texture.canvas_green",
+            "Texture.canvas_cyan",
+            "Texture.canvas_light_blue",
+            "Texture.canvas_blue",
+            "Texture.canvas_purple",
+            "Texture.canvas_magenta",
+            "Texture.canvas_pink"
+          ]
+        }
+      },
+      "geometry": "Geometry.canvas",
+      "materials": [
+        {
+          "*": "Material.canvas"
+        }
+      ],
+      "textures": [
+        "Array.canvas[q.property('create:sail_color') == 'light_gray' ? 1 : (q.property('create:sail_color') == 'gray' ? 2 : (q.property('create:sail_color') == 'black' ? 3 : (q.property('create:sail_color') == 'brown' ? 4 : (q.property('create:sail_color') == 'red' ? 5 : (q.property('create:sail_color') == 'orange' ? 6 : (q.property('create:sail_color') == 'yellow' ? 7 : (q.property('create:sail_color') == 'lime' ? 8 : (q.property('create:sail_color') == 'green' ? 9 : (q.property('create:sail_color') == 'cyan' ? 10 : (q.property('create:sail_color') == 'light_blue' ? 11 : (q.property('create:sail_color') == 'blue' ? 12 : (q.property('create:sail_color') == 'purple' ? 13 : (q.property('create:sail_color') == 'magenta' ? 14 : (q.property('create:sail_color') == 'pink' ? 15 : 0))))))))))))))]"
+      ]
+    }
+  }
+}

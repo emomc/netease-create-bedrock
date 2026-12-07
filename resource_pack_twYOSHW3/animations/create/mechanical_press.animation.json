@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.create_bedrock.create.mechanical_press.head_movement": {
+      "loop": true,
+      "bones": {
+        "press_head": {
+          "position": [
+            0,
+            "v.press_smooth",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

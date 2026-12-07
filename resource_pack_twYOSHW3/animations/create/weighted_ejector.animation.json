@@ -1,0 +1,82 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.weighted_ejector.facing": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "q.property('create:cardinal_rotation') == 'south' ? 0 : q.property('create:cardinal_rotation') == 'west' ? -90 : q.property('create:cardinal_rotation') == 'east' ? 90 : 180",
+            0
+          ]
+        }
+      }
+    },
+    "animation.weighted_ejector.ejector": {
+      "loop": false,
+      "animation_length": 0.6,
+      "bones": {
+        "Panel": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.05": [
+              3,
+              0,
+              0
+            ],
+            "0.1": [
+              14,
+              0,
+              0
+            ],
+            "0.16": [
+              38,
+              0,
+              0
+            ],
+            "0.22": [
+              59,
+              0,
+              0
+            ],
+            "0.27": [
+              67.5,
+              0,
+              0
+            ],
+            "0.34": [
+              63,
+              0,
+              0
+            ],
+            "0.42": [
+              43,
+              0,
+              0
+            ],
+            "0.5": [
+              17,
+              0,
+              0
+            ],
+            "0.56": [
+              4,
+              0,
+              0
+            ],
+            "0.6": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

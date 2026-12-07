@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "create:stonecutting_polished_cut_limestone_slab"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "create:limestone"
+      }
+    ],
+    "result": {
+      "count": 2,
+      "item": "create:polished_cut_limestone_slab"
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

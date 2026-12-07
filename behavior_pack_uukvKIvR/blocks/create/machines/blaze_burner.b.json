@@ -1,0 +1,76 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:blaze_burner",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.building"
+      }
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:blaze_burner",
+          "render_method": "alpha_test_to_opaque",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.blaze_burner.empity"
+      },
+      "minecraft:item_visual": {
+        "material_instances": {
+          "*": {
+            "texture": "create:blaze_burner",
+            "render_method": "alpha_test_to_opaque",
+            "ambient_occlusion": false
+          }
+        },
+        "geometry": {
+          "identifier": "geometry.blaze_burner"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3.5
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#3B3023",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "netease:block_entity": {
+        "tick": true,
+        "movable": false
+      },
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      }
+    }
+  }
+}

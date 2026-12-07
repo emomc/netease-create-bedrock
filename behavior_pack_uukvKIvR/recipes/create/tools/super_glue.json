@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "create:super_glue"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "AS",
+      "NA"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:slime_ball"
+      },
+      "S": {
+        "item": "create:iron_sheet"
+      },
+      "N": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "result": {
+      "item": "create:super_glue",
+      "count": 1
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

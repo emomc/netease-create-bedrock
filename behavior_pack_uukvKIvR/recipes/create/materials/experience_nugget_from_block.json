@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "create:experience_nugget_from_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "create:experience_block"
+      }
+    ],
+    "result": {
+      "item": "create:experience_nugget",
+      "count": 9
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "create:andesite_alloy",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.materials"
+      }
+    },
+    "components": {
+      "minecraft:icon": "create:andesite_alloy",
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

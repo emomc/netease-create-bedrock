@@ -1,0 +1,36 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "NetEase development port. Original assets: Vatonage / Create-Mod-Bedrock.",
+    "min_engine_version": [
+      1,
+      21,
+      120
+    ],
+    "name": "Create Bedrock - NetEase Resources",
+    "uuid": "3020eb51-fb96-4242-9b20-5d3ab87285b2",
+    "version": [
+      0,
+      1,
+      4
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "78aa1fba-015e-4ac7-ad82-bec8e800d666",
+      "version": [
+        0,
+        1,
+        4
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Vatonage",
+      "Create-Mod-Bedrock contributors"
+    ],
+    "product_type": "addon"
+  }
+}

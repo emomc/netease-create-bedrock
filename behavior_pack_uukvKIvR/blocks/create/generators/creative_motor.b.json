@@ -1,0 +1,280 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:creative_motor",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.kinetics"
+      },
+      "states": {
+        "create:active_generator": [
+          true,
+          false
+        ],
+        "create:facing_direction": [
+          "south",
+          "north",
+          "east",
+          "west",
+          "up",
+          "down"
+        ],
+        "create:is_spinning": [
+          false,
+          true
+        ],
+        "create:rotation_phase": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:creative_motor",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -7,
+          0,
+          -8
+        ],
+        "size": [
+          14,
+          14.5,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -7,
+          0,
+          -8
+        ],
+        "size": [
+          14,
+          14.5,
+          16
+        ]
+      },
+      "minecraft:item_visual": {
+        "geometry": {
+          "identifier": "geometry.create_bedrock.create.creative_motor"
+        },
+        "material_instances": {
+          "*": {
+            "texture": "create:creative_motor",
+            "render_method": "alpha_test",
+            "ambient_occlusion": false
+          }
+        }
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.create_bedrock.create.creative_motor",
+        "bone_visibility": {
+          "rpm": true
+        }
+      },
+      "minecraft:destructible_by_mining": false,
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#5D2980",
+      "netease:block_entity": {
+        "tick": true,
+        "movable": false
+      },
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:facing_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              -90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'up'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              -90,
+              0,
+              0
+            ]
+          },
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.creative_motor",
+            "bone_visibility": {
+              "rpm": true,
+              "horizontal": false
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              1.5,
+              -8
+            ],
+            "size": [
+              14,
+              13,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              1.5,
+              -8
+            ],
+            "size": [
+              14,
+              13,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'down'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.creative_motor",
+            "bone_visibility": {
+              "rpm": true,
+              "horizontal": false
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              1.5,
+              -8
+            ],
+            "size": [
+              14,
+              13,
+              16
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              1.5,
+              -8
+            ],
+            "size": [
+              14,
+              13,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:rotation_phase') == 0",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.creative_motor.netease_phase_0",
+            "bone_visibility": {
+              "rpm": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:rotation_phase') == 1",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.creative_motor.netease_phase_1",
+            "bone_visibility": {
+              "rpm": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:rotation_phase') == 2",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.creative_motor.netease_phase_2",
+            "bone_visibility": {
+              "rpm": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:rotation_phase') == 3",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.creative_motor.netease_phase_3",
+            "bone_visibility": {
+              "rpm": true
+            }
+          }
+        }
+      }
+    ]
+  }
+}

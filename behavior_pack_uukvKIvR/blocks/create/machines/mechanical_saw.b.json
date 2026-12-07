@@ -1,0 +1,139 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:mechanical_saw",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.kinetics"
+      },
+      "states": {
+        "create:is_spinning": [
+          false,
+          true
+        ]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:mechanical_saw",
+          "render_method": "alpha_test_to_opaque",
+          "ambient_occlusion": false
+        },
+        "create:saw": {
+          "texture": "create:stonecutter_blade_off",
+          "render_method": "alpha_test_to_opaque",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.create_bedrock.create.mechanical_saw",
+        "bone_visibility": {
+          "rpm": true
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -4
+        ],
+        "size": [
+          16,
+          16,
+          12
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -4
+        ],
+        "size": [
+          16,
+          16,
+          12
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 7.5
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#52320E",
+      "netease:block_entity": {
+        "tick": true,
+        "movable": false
+      },
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:is_spinning')",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "create:mechanical_saw",
+              "render_method": "alpha_test_to_opaque",
+              "ambient_occlusion": false
+            },
+            "create:saw": {
+              "texture": "create:stonecutter_blade_on",
+              "render_method": "alpha_test_to_opaque",
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              -90,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

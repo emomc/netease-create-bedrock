@@ -1,0 +1,154 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.create_bedrock.create.glue_selection.scale": {
+      "loop": true,
+      "bones": {
+        "NE": {
+          "scale": [
+            1,
+            "q.property('create:scale_y')",
+            1
+          ],
+          "position": [
+            "-8 * (q.property('create:scale_x') - 1)",
+            0,
+            "-8 * (q.property('create:scale_z') - 1)"
+          ]
+        },
+        "NW": {
+          "scale": [
+            1,
+            "q.property('create:scale_y')",
+            1
+          ],
+          "position": [
+            "8 * (q.property('create:scale_x') - 1)",
+            0,
+            "-8 * (q.property('create:scale_z') - 1)"
+          ]
+        },
+        "SE": {
+          "scale": [
+            1,
+            "q.property('create:scale_y')",
+            1
+          ],
+          "position": [
+            "-8 * (q.property('create:scale_x') - 1)",
+            0,
+            "8 * (q.property('create:scale_z') - 1)"
+          ]
+        },
+        "SW": {
+          "scale": [
+            1,
+            "q.property('create:scale_y')",
+            1
+          ],
+          "position": [
+            "8 * (q.property('create:scale_x') - 1)",
+            0,
+            "8 * (q.property('create:scale_z') - 1)"
+          ]
+        },
+        "BN": {
+          "scale": [
+            "q.property('create:scale_x')",
+            1,
+            1
+          ],
+          "position": [
+            0,
+            "-8 * (q.property('create:scale_y') - 1)",
+            "-8 * (q.property('create:scale_z') - 1)"
+          ]
+        },
+        "BS": {
+          "scale": [
+            "q.property('create:scale_x')",
+            1,
+            1
+          ],
+          "position": [
+            0,
+            "-8 * (q.property('create:scale_y') - 1)",
+            "8 * (q.property('create:scale_z') - 1)"
+          ]
+        },
+        "BW": {
+          "scale": [
+            1,
+            1,
+            "q.property('create:scale_z')"
+          ],
+          "position": [
+            "8 * (q.property('create:scale_x') - 1)",
+            "-8 * (q.property('create:scale_y') - 1)",
+            0
+          ]
+        },
+        "BE": {
+          "scale": [
+            1,
+            1,
+            "q.property('create:scale_z')"
+          ],
+          "position": [
+            "-8 * (q.property('create:scale_x') - 1)",
+            "-8 * (q.property('create:scale_y') - 1)",
+            0
+          ]
+        },
+        "TN": {
+          "scale": [
+            "q.property('create:scale_x')",
+            1,
+            1
+          ],
+          "position": [
+            0,
+            "8 * (q.property('create:scale_y') - 1)",
+            "-8 * (q.property('create:scale_z') - 1)"
+          ]
+        },
+        "TS": {
+          "scale": [
+            "q.property('create:scale_x')",
+            1,
+            1
+          ],
+          "position": [
+            0,
+            "8 * (q.property('create:scale_y') - 1)",
+            "8 * (q.property('create:scale_z') - 1)"
+          ]
+        },
+        "TW": {
+          "scale": [
+            1,
+            1,
+            "q.property('create:scale_z')"
+          ],
+          "position": [
+            "8 * (q.property('create:scale_x') - 1)",
+            "8 * (q.property('create:scale_y') - 1)",
+            0
+          ]
+        },
+        "TE": {
+          "scale": [
+            1,
+            1,
+            "q.property('create:scale_z')"
+          ],
+          "position": [
+            "-8 * (q.property('create:scale_x') - 1)",
+            "8 * (q.property('create:scale_y') - 1)",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

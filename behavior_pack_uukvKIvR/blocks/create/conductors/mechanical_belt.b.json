@@ -1,0 +1,325 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:mechanical_belt",
+      "menu_category": {
+        "category": "none"
+      },
+      "states": {
+        "create:slope": [
+          "horizontal",
+          "diagonal",
+          "vertical"
+        ],
+        "create:part": [
+          "start",
+          "middle",
+          "end"
+        ],
+        "create:has_pulley": [
+          false,
+          true
+        ],
+        "create:diagonal_flip": [
+          false,
+          true
+        ],
+        "create:is_spinning": [
+          false,
+          true
+        ]
+      },
+      "traits": {
+        "minecraft:placement_position": {
+          "enabled_states": [
+            "minecraft:block_face"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:mechanical_belt",
+          "render_method": "alpha_test_to_opaque",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:destruction_particles": {
+        "texture": "create:mechanical_belt"
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.create_bedrock.create.mechanical_belt",
+        "bone_visibility": {
+          "diagonal_start": false,
+          "diagonal_end": false,
+          "middle_vertical": false,
+          "middle_bottom_vertical": false,
+          "start_vertical": false,
+          "start_bottom_vertical": false,
+          "end_vertical": false,
+          "end_bottom_vertical": false
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          3,
+          -7
+        ],
+        "size": [
+          16,
+          10,
+          14
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          3,
+          -7
+        ],
+        "size": [
+          16,
+          10,
+          14
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 7.5
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#242424",
+      "netease:block_entity": {
+        "tick": true,
+        "movable": false
+      },
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:slope') == 'vertical'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -5,
+              0,
+              -7
+            ],
+            "size": [
+              10,
+              16,
+              14
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -5,
+              0,
+              -7
+            ],
+            "size": [
+              10,
+              16,
+              14
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:block_face') == 'east' || q.block_state('minecraft:block_face') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:block_face') == 'up' || q.block_state('minecraft:block_face') == 'down'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:slope') == 'diagonal' && q.block_state('create:part') == 'start' && !q.block_state('create:diagonal_flip')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -7
+            ],
+            "size": [
+              16,
+              19,
+              14
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              3,
+              -7
+            ],
+            "size": [
+              16,
+              13,
+              14
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:slope') == 'diagonal' && q.block_state('create:part') == 'start' && q.block_state('create:diagonal_flip')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -7
+            ],
+            "size": [
+              16,
+              19,
+              14
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              3,
+              -7
+            ],
+            "size": [
+              16,
+              13,
+              14
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:slope') == 'diagonal' && q.block_state('create:part') == 'end' && !q.block_state('create:diagonal_flip')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -7
+            ],
+            "size": [
+              16,
+              13,
+              14
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -7
+            ],
+            "size": [
+              16,
+              13,
+              14
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:slope') == 'diagonal' && q.block_state('create:part') == 'end' && q.block_state('create:diagonal_flip')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -7
+            ],
+            "size": [
+              16,
+              13,
+              14
+            ]
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              0,
+              -7
+            ],
+            "size": [
+              16,
+              13,
+              14
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:slope') == 'diagonal' && q.block_state('create:part') == 'middle' && !q.block_state('create:diagonal_flip')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -7
+            ],
+            "size": [
+              16,
+              18,
+              14
+            ]
+          },
+          "minecraft:selection_box": true
+        }
+      },
+      {
+        "condition": "q.block_state('create:slope') == 'diagonal' && q.block_state('create:part') == 'middle' && q.block_state('create:diagonal_flip')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              0,
+              -7
+            ],
+            "size": [
+              16,
+              18,
+              14
+            ]
+          },
+          "minecraft:selection_box": true
+        }
+      }
+    ]
+  }
+}

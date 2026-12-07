@@ -1,0 +1,175 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:mechanical_pump",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.kinetics"
+      },
+      "states": {
+        "create:is_spinning": [
+          false,
+          true
+        ],
+        "create:reversed": [
+          false,
+          true
+        ],
+        "create:facing_direction": [
+          "south",
+          "north",
+          "east",
+          "west",
+          "up",
+          "down"
+        ]
+      }
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:mechanical_pump",
+          "render_method": "alpha_test_to_opaque",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.mechanical_pump",
+        "bone_visibility": {
+          "rpm": true,
+          "cog": false
+        }
+      },
+      "minecraft:item_visual": {
+        "material_instances": {
+          "*": {
+            "texture": "create:mechanical_pump",
+            "render_method": "alpha_test_to_opaque",
+            "ambient_occlusion": false
+          }
+        },
+        "geometry": {
+          "identifier": "geometry.mechanical_pump"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          2,
+          -8
+        ],
+        "size": [
+          16,
+          14,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          2,
+          -8
+        ],
+        "size": [
+          16,
+          14,
+          16
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 7.5
+      },
+      "minecraft:destruction_particles": {
+        "texture": "create:mechanical_pump"
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#6F6048",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "netease:block_entity": {
+        "tick": true,
+        "movable": false
+      },
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:facing_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              -90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'up'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              -90,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'down'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

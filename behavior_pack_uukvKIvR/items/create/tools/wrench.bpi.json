@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "create:wrench",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.materials"
+      }
+    },
+    "components": {
+      "minecraft:icon": "create:wrench",
+      "minecraft:display_name": {
+        "value": "item.create:wrench.name"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:use_modifiers": {
+        "use_duration": 0.05,
+        "movement_modifier": 1.0
+      }
+    }
+  }
+}

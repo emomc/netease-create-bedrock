@@ -1,0 +1,19 @@
+{
+  "blocks": 308,
+  "items": 54,
+  "recipes": 474,
+  "geometries": 272,
+  "pngs": 880,
+  "json_files": 1205,
+  "max_state_bits": 15,
+  "particles": 43,
+  "attachables": 2,
+  "animation_ids": 121,
+  "animation_controller_ids": 5,
+  "render_controller_ids": 36,
+  "features": 6,
+  "feature_rules": 6,
+  "errors": [],
+  "warnings": [],
+  "runtime_tested": false
+}

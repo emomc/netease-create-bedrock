@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "create:green_windmill_sail"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "WS",
+      "SA"
+    ],
+    "key": {
+      "A": {
+        "item": "create:andesite_alloy"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      },
+      "W": {
+        "item": "minecraft:green_wool"
+      }
+    },
+    "result": {
+      "item": "create:green_windmill_sail",
+      "count": 2
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "create:vault"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "IBI"
+    ],
+    "key": {
+      "I": {
+        "item": "create:iron_sheet"
+      },
+      "B": {
+        "item": "minecraft:barrel"
+      }
+    },
+    "result": {
+      "item": "create:vault",
+      "count": 1
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

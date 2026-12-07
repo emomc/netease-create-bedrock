@@ -1,0 +1,63 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.create_bedrock.create.deployer_filter.flat_item": {
+      "loop": true,
+      "bones": {
+        "right_world_offset": {
+          "position": [
+            0,
+            -0.35,
+            0
+          ],
+          "scale": 0.55
+        },
+        "right_entity": {
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right_world_rot": {
+          "rotation": [
+            90,
+            0,
+            0
+          ]
+        },
+        "right_y_world": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right_adjust_xz": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right_adjust_y": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "right_pivot_minus": {
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "left_world_offset": {
+          "scale": 0
+        }
+      }
+    }
+  }
+}

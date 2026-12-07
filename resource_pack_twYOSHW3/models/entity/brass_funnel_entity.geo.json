@@ -1,0 +1,74 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.create_bedrock.create.brass_funnel_entity",
+        "texture_width": 1,
+        "texture_height": 1,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 3.5,
+        "visible_bounds_offset": [
+          0,
+          1.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "all",
+          "pivot": [
+            0,
+            8,
+            0
+          ]
+        },
+        {
+          "name": "root2",
+          "parent": "all",
+          "pivot": [
+            0,
+            12.5,
+            -0.9
+          ]
+        },
+        {
+          "name": "bone2",
+          "parent": "root2",
+          "pivot": [
+            0,
+            12.5,
+            -0.9
+          ]
+        },
+        {
+          "name": "pivot2",
+          "parent": "bone2",
+          "pivot": [
+            0,
+            12.5,
+            -0.9
+          ]
+        },
+        {
+          "name": "rightarm",
+          "parent": "pivot2",
+          "pivot": [
+            0,
+            12.5,
+            -0.9
+          ]
+        },
+        {
+          "name": "rightitem",
+          "parent": "rightarm",
+          "pivot": [
+            0,
+            12.5,
+            -0.9
+          ]
+        }
+      ]
+    }
+  ]
+}

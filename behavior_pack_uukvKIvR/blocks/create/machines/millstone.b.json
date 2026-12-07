@@ -1,0 +1,85 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:millstone",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.kinetics"
+      },
+      "states": {
+        "create:is_spinning": [
+          false,
+          true
+        ]
+      }
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:millstone",
+          "render_method": "alpha_test_to_opaque",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ]
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.create_bedrock.create.millstone",
+        "bone_visibility": {
+          "rpm": true
+        }
+      },
+      "minecraft:item_visual": {
+        "material_instances": {
+          "*": {
+            "texture": "create:millstone",
+            "render_method": "alpha_test_to_opaque",
+            "ambient_occlusion": false
+          }
+        },
+        "geometry": {
+          "identifier": "geometry.create_bedrock.create.millstone"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 7.5
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#52320E",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "netease:block_entity": {
+        "tick": true,
+        "movable": false
+      },
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      }
+    }
+  }
+}

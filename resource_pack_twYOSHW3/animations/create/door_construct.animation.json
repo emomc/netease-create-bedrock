@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.create_bedrock.create.door_construct.open": {
+      "loop": true,
+      "bones": {
+        "door_panel": {
+          "rotation": [
+            0,
+            "v.door_open * 90 * v.door_hinge",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.create_bedrock.create.andesite_door_visual",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "closed_lower",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "closed_lower3",
+          "parent": "closed_lower",
+          "pivot": [
+            8,
+            0,
+            8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0,
+                0,
+                5
+              ],
+              "size": [
+                8,
+                16,
+                3
+              ],
+              "uv": [
+                8,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "closed_lower2",
+          "parent": "closed_lower3",
+          "pivot": [
+            0,
+            0,
+            8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                0,
+                5
+              ],
+              "size": [
+                8,
+                16,
+                3
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

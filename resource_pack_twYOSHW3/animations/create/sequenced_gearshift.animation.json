@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.create_bedrock.create.sequenced_gearshift.rotation": {
+      "loop": true,
+      "bones": {
+        "facing_rotation": {
+          "rotation": [
+            "q.property('create:is_vertical') ? (q.property('create:vertical_up') ? -90 : 90) : 0",
+            "v.rotation == 'north' ? 180 : v.rotation == 'west' ? 90 : v.rotation == 'east' ? -90 : 0",
+            0
+          ]
+        },
+        "rpm": {
+          "rotation": [
+            0,
+            0,
+            "v.rpm * v.visual_sign"
+          ]
+        },
+        "rpm2": {
+          "rotation": [
+            0,
+            0,
+            "v.rpm2 * v.visual_sign"
+          ]
+        }
+      }
+    }
+  }
+}

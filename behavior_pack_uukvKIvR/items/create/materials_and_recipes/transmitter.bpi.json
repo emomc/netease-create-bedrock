@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "create:transmitter",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.materials"
+      }
+    },
+    "components": {
+      "minecraft:icon": "create:transmitter",
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

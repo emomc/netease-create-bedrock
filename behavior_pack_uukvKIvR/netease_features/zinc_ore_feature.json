@@ -1,0 +1,37 @@
+{
+  "format_version": "1.14.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "create:zinc_ore_feature"
+    },
+    "count": 12,
+    "discard_chance_on_air_exposure": 0.0,
+    "replace_rules": [
+      {
+        "places_block": "create:zinc_ore",
+        "may_replace": [
+          {
+            "name": "minecraft:stone"
+          },
+          {
+            "name": "minecraft:granite"
+          },
+          {
+            "name": "minecraft:diorite"
+          },
+          {
+            "name": "minecraft:andesite"
+          }
+        ]
+      },
+      {
+        "places_block": "create:deepslate_zinc_ore",
+        "may_replace": [
+          {
+            "name": "minecraft:deepslate"
+          }
+        ]
+      }
+    ]
+  }
+}

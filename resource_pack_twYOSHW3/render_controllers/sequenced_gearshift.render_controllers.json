@@ -1,0 +1,16 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.create_bedrock.create.sequenced_gearshift": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "q.property('create:powered') ? Texture.powered : Texture.default"
+      ]
+    }
+  }
+}

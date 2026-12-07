@@ -1,0 +1,100 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:crushing_wheel",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.kinetics"
+      },
+      "states": {
+        "create:is_spinning": [
+          false,
+          true
+        ],
+        "create:facing_direction": [
+          "south",
+          "north",
+          "east",
+          "west",
+          "up",
+          "down"
+        ]
+      }
+    },
+    "components": {
+      "minecraft:map_color": "#7C7C7C",
+      "minecraft:geometry": "geometry.create_bedrock.create.crushing_wheel_item",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:crushing_wheel",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:item_visual": {
+        "material_instances": {
+          "*": {
+            "texture": "create:crushing_wheel",
+            "render_method": "alpha_test",
+            "ambient_occlusion": false
+          }
+        },
+        "geometry": {
+          "identifier": "geometry.create_bedrock.create.crushing_wheel_item"
+        }
+      },
+      "minecraft:destruction_particles": {
+        "texture": "create:crushing_wheel"
+      },
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:transformation": {
+        "rotation": [
+          90,
+          0,
+          0
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 7.5
+      },
+      "netease:block_entity": {
+        "tick": true,
+        "movable": false
+      },
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:facing_direction') == 'north' || q.block_state('create:facing_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:facing_direction') == 'west' || q.block_state('create:facing_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "create:brass_funnel"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "E",
+      "B",
+      "K"
+    ],
+    "key": {
+      "E": {
+        "item": "create:electron_tube"
+      },
+      "B": {
+        "item": "create:brass_ingot"
+      },
+      "K": {
+        "item": "minecraft:dried_kelp"
+      }
+    },
+    "result": {
+      "item": "create:brass_funnel",
+      "count": 2
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

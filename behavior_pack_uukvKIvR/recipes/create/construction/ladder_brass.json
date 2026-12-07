@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "create:ladder_brass"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "pattern": [
+      "B B",
+      "BBB",
+      "B B"
+    ],
+    "key": {
+      "B": {
+        "item": "create:brass_nugget"
+      }
+    },
+    "result": {
+      "item": "create:ladder_brass",
+      "count": 3
+    }
+  }
+}

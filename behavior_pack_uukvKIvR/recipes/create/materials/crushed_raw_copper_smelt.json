@@ -1,0 +1,17 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "create:copper_ingot_from_crushed_raw_copper"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "create:crushed_raw_copper",
+    "output": "minecraft:copper_ingot",
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

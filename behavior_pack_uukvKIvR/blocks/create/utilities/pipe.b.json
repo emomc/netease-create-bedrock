@@ -1,0 +1,1295 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:pipe",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.building"
+      },
+      "states": {
+        "create:shape": [
+          "straight",
+          "elbow",
+          "vertical",
+          "junction"
+        ],
+        "create:end_type": [
+          "open",
+          "front",
+          "back",
+          "both"
+        ],
+        "create:elbow_type": [
+          "up",
+          "down",
+          "n_e",
+          "n_w",
+          "s_e",
+          "s_w"
+        ],
+        "create:junction_base": [
+          "n",
+          "s",
+          "e",
+          "w",
+          "ns",
+          "ew",
+          "n_e",
+          "n_w",
+          "s_e",
+          "s_w",
+          "ns_e",
+          "ns_w",
+          "n_ew",
+          "s_ew",
+          "ns_ew"
+        ],
+        "create:junction_vertical": [
+          "none",
+          "u",
+          "d",
+          "ud"
+        ]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "geometry.pipe_straight_open"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:pipes",
+          "render_method": "alpha_test_to_opaque",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:item_visual": {
+        "geometry": {
+          "identifier": "geometry.pipe_straight_open"
+        },
+        "material_instances": {
+          "*": {
+            "texture": "create:pipes",
+            "render_method": "alpha_test_to_opaque",
+            "ambient_occlusion": false
+          }
+        }
+      },
+      "minecraft:destruction_particles": {
+        "texture": "create:pipes"
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -5,
+          3,
+          -8
+        ],
+        "size": [
+          10,
+          10,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -5,
+          3,
+          -8
+        ],
+        "size": [
+          10,
+          10,
+          16
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#6F6048",
+      "tag:minecraft:is_pickaxe_item_destructible": {}
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ew' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ew"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ew' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ew_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ew' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ew_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ew' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ew_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'e' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_e"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'e' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_e_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'e' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_e_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'e' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_e_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'w' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_w"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'w' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_w_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'w' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_w_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'w' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_w_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_e' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_e"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_e' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_e_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_e' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_e_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_e' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_e_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_w' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_w"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_w' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_w_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_w' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_w_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_w' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_w_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_e' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_e"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_e' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_e_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_e' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_e_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_e' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_e_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_w' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_w"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_w' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_w_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_w' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_w_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_w' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_w_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_e' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_e"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_e' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_e_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_e' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_e_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_e' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_e_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_w' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_w"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_w' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_w_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_w' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_w_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_w' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_w_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_ew' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_ew"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_ew' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_ew_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_ew' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_ew_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'n_ew' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_n_ew_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_ew' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_ew"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_ew' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_ew_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_ew' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_ew_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 's_ew' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_s_ew_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_ew' && q.block_state('create:junction_vertical') == 'none'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_ew"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_ew' && q.block_state('create:junction_vertical') == 'u'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_ew_u"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_ew' && q.block_state('create:junction_vertical') == 'd'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_ew_d"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'junction' && q.block_state('create:junction_base') == 'ns_ew' && q.block_state('create:junction_vertical') == 'ud'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_junction_ns_ew_ud"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "(q.block_state('create:shape') == 'straight' || q.block_state('create:shape') == 'vertical') && q.block_state('create:end_type') == 'open'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_straight_open"
+          }
+        }
+      },
+      {
+        "condition": "(q.block_state('create:shape') == 'straight' || q.block_state('create:shape') == 'vertical') && q.block_state('create:end_type') == 'front'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_straight_front"
+          }
+        }
+      },
+      {
+        "condition": "(q.block_state('create:shape') == 'straight' || q.block_state('create:shape') == 'vertical') && q.block_state('create:end_type') == 'back'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_straight_back"
+          }
+        }
+      },
+      {
+        "condition": "(q.block_state('create:shape') == 'straight' || q.block_state('create:shape') == 'vertical') && q.block_state('create:end_type') == 'both'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_straight_both"
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'straight' && q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'straight' && q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'straight' && q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'straight' && q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'up' && q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'up' && q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'up' && q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'up' && q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'down' && q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              180,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'down' && q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              180,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'down' && q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              180,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'down' && q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              180,
+              270,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 's_w'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              90
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 's_e'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              270
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'n_w'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              90
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'elbow' && q.block_state('create:elbow_type') == 'n_e'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.pipe_elbow"
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              270
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:shape') == 'vertical'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

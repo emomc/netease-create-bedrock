@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "create:blue_windmill_sail"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "WS",
+      "SA"
+    ],
+    "key": {
+      "A": {
+        "item": "create:andesite_alloy"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      },
+      "W": {
+        "item": "minecraft:blue_wool"
+      }
+    },
+    "result": {
+      "item": "create:blue_windmill_sail",
+      "count": 2
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

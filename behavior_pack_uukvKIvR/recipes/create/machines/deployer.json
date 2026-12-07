@@ -1,0 +1,34 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "create:deployer"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "E",
+      "A",
+      "H"
+    ],
+    "key": {
+      "E": {
+        "item": "create:electron_tube"
+      },
+      "A": {
+        "item": "create:andesite_casing"
+      },
+      "H": {
+        "item": "create:brass_hand"
+      }
+    },
+    "result": {
+      "item": "create:deployer",
+      "count": 1
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

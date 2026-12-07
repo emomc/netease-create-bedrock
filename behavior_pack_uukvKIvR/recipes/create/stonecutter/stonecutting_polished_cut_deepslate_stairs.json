@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "create:stonecutting_polished_cut_deepslate_stairs"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:deepslate"
+      }
+    ],
+    "result": {
+      "count": 1,
+      "item": "create:polished_cut_deepslate_stairs"
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

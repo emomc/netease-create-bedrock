@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "create:mechanical_arm"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "SSA",
+      "S  ",
+      "PB "
+    ],
+    "key": {
+      "S": {
+        "item": "create:brass_sheet"
+      },
+      "A": {
+        "item": "create:andesite_alloy"
+      },
+      "P": {
+        "item": "create:precision_mechanism"
+      },
+      "B": {
+        "item": "create:brass_casing"
+      }
+    },
+    "result": {
+      "item": "create:mechanical_arm",
+      "count": 1
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

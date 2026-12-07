@@ -1,0 +1,25 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.create_bedrock.create.mechanical_drill.fure": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "facing_rotation": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              -450
+            ]
+          }
+        }
+      }
+    }
+  }
+}

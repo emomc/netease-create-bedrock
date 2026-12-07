@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "create:brass_nugget_from_ingot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "create:brass_ingot"
+      }
+    ],
+    "result": {
+      "item": "create:brass_nugget",
+      "count": 9
+    },
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    }
+  }
+}

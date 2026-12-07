@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:item": {
+    "description": {
+      "identifier": "create:crushed_raw_gold",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.materials"
+      }
+    },
+    "components": {
+      "minecraft:icon": "create:crushed_raw_gold",
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.create_bedrock.create.hand_crank": {
+      "loop": true,
+      "bones": {
+        "crank": {
+          "rotation": [
+            0,
+            0,
+            "v.crank_spin"
+          ]
+        }
+      }
+    }
+  }
+}

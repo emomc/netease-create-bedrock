@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.create_bedrock.create.gauge.pointer": {
+      "loop": true,
+      "bones": {
+        "gauge": {
+          "rotation": [
+            "v.rotation == 'up' ? 90 : v.rotation == 'down' ? -90 : 0",
+            0,
+            0
+          ]
+        },
+        "pointer": {
+          "rotation": [
+            "v.dial_state * 90",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

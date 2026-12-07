@@ -1,0 +1,27 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.create_bedrock.create.radial_chassis_construct_side": {
+      "geometry": "Geometry.side",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "q.property('create:chassis_sticky') ? Texture.side_sticky : Texture.side"
+      ]
+    },
+    "controller.render.create_bedrock.create.radial_chassis_construct_end": {
+      "geometry": "Geometry.end",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.end"
+      ]
+    }
+  }
+}

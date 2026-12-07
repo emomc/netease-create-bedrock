@@ -1,0 +1,159 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:block": {
+    "description": {
+      "identifier": "create:shaft",
+      "menu_category": {
+        "category": "items",
+        "group": "create:itemGroup.name.kinetics"
+      },
+      "traits": {
+        "minecraft:placement_position": {
+          "enabled_states": [
+            "minecraft:block_face"
+          ]
+        }
+      },
+      "states": {
+        "create:is_spinning": [
+          false,
+          true
+        ],
+        "create:rotation_phase": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "components": {
+      "minecraft:map_color": "#555555",
+      "minecraft:geometry": "geometry.create_bedrock.create.shaft",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "create:shaft",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:item_visual": {
+        "material_instances": {
+          "*": {
+            "texture": "create:shaft",
+            "render_method": "alpha_test",
+            "ambient_occlusion": false
+          }
+        },
+        "geometry": {
+          "identifier": "geometry.create_bedrock.create.shaft"
+        }
+      },
+      "minecraft:destruction_particles": {
+        "texture": "create:shaft"
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -3,
+          5,
+          -8
+        ],
+        "size": [
+          6,
+          6,
+          16
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -3,
+          5,
+          -8
+        ],
+        "size": [
+          6,
+          6,
+          16
+        ]
+      },
+      "minecraft:transformation": {
+        "rotation": [
+          90,
+          0,
+          0
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 7.5
+      },
+      "netease:block_entity": {
+        "tick": true,
+        "movable": false
+      },
+      "netease:listen_block_remove": {
+        "value": true
+      },
+      "netease:neighborchanged_sendto_script": {
+        "value": true
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('minecraft:block_face') == 'north' || q.block_state('minecraft:block_face') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:block_face') == 'west' || q.block_state('minecraft:block_face') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:rotation_phase') == 0",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.shaft.netease_phase_0"
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:rotation_phase') == 1",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.shaft.netease_phase_1"
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:rotation_phase') == 2",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.shaft.netease_phase_2"
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('create:rotation_phase') == 3",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.create_bedrock.create.shaft.netease_phase_3"
+          }
+        }
+      }
+    ]
+  }
+}
